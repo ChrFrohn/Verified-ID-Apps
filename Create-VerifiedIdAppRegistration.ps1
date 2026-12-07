@@ -5,7 +5,7 @@
     Creates app registration and grants permissions for Microsoft Entra Verified ID deployment
 
 .DESCRIPTION
-    Part of the Entra Verified ID project: https://github.com/ChrFrohn/Entra-Verified-ID
+    Part of the Entra Verified ID project: https://github.com/ChrFrohn/Verified-ID-Apps
     Author: Christian Frohn
     LinkedIn: https://www.linkedin.com/in/frohn/
 

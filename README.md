@@ -54,7 +54,7 @@ You also need to gather these values from your Entra Verified ID configuration:
 
 Click the Deploy to Azure button and provide the configuration values from Step 2:
 
-[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FChrFrohn%2FEntra-Verified-ID%2Fmain%2Fdeploy%2Fazuredeploy.json)
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FChrFrohn%2FVerified-ID-Apps%2Fmain%2Fdeploy%2Fazuredeploy.json)
 
 The deployment will create both applications in a shared App Service Plan in your Azure subscription.
 
